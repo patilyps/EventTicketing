@@ -3,4 +3,5 @@
   <Project Path="EventTicketing.Domain/EventTicketing.Domain.csproj" />
   <Project Path="EventTicketing.Infrastructure/EventTicketing.Infrastructure.csproj" />
   <Project Path="EventTicketing.InterfaceAdapters/EventTicketing.InterfaceAdapters.csproj" />
+  <Project Path="EventTicketing.UnitTests/EventTicketing.UnitTests.csproj" />
 </Solution>
